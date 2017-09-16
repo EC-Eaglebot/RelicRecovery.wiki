@@ -1,0 +1,1 @@
+ [Here is a page](https://github.com/ftctechnh/ftc_app/wiki/Identifying-Vuforia-VuMarks) about how to use the VuMark software
